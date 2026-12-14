@@ -1,0 +1,6 @@
+{
+  "name": "Radio Bouskoura",
+  "description": "Site officiel de streaming en direct de Radio Bouskoura avec lecteur audio intégré et dossier éditorial sur l'histoire culturelle de Radio Ifrane et Radio Mars par Aziz Mustaphi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
