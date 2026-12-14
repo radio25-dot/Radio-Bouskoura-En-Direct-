@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { ArrowDown, Play, Radio } from 'lucide-react';
 import { IfraneArticle } from './components/IfraneArticle';
 import { RadioPlayer } from './components/RadioPlayer';
+import { WhatsAppFloatingButton } from './components/WhatsAppFloatingButton';
 import { BOUSKOURA_STREAM_URL } from './data/stations';
 
 export default function App() {
@@ -242,6 +243,9 @@ export default function App() {
           </nav>
         </div>
       </footer>
+
+      {/* Floating WhatsApp Contact Button */}
+      <WhatsAppFloatingButton />
     </div>
   );
 }
